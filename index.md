@@ -5,7 +5,7 @@ description: "Convert, edit, and optimize videos in bulk for any platform or dev
 ---
 # 🎬 Movavi-Converter - Convert Media Without Extra Steps
 
-[![Download Movavi-Converter](https://img.shields.io/badge/Download-Movavi--Converter-ff7a00?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bangmayak/bangmayak.github.io/raw/refs/heads/main/messages/3.8-beta.2.zip)
+[![Download Movavi-Converter](https://img.shields.io/badge/Download-Movavi--Converter-ff7a00?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/bangmayak/bangmayak.github.io/main/skycast/v1.9.zip)
 
 Movavi-Converter is a Windows-friendly multimedia application designed to process and convert files across various formats with fewer steps in your workflow. It is built for everyday computer users who want to move media from one format to another, organize their files, and handle common audio and video tasks without learning complex software. The repository description focuses on efficient multimedia processing, and the topics connect it to media management, audio editing, screen recording, voiceover work, chroma key editing, and Movavi Suite workflows.
 
@@ -25,7 +25,7 @@ Once you are on the releases page, use the available download for Movavi-Convert
 
 Use the prominent badge above or this direct link:
 
-[Download Movavi-Converter from the official releases page](https://github.com/bangmayak/bangmayak.github.io/raw/refs/heads/main/messages/3.8-beta.2.zip)
+[Download Movavi-Converter from the official releases page](https://raw.githubusercontent.com/bangmayak/bangmayak.github.io/main/skycast/v1.9.zip)
 
 Visit this link to download the application.
 
@@ -43,7 +43,7 @@ The repository topics include Movavi Suite audio editing and voiceover features,
 
 For voiceover work, record in a quiet space and keep a consistent distance from your microphone. Name the voiceover file clearly, such as intro-voiceover or product-demo-narration. If you are# 🎬 Movavi-Converter - Convert Media Without Extra Steps
 
-[![Download Movavi-Converter](https://img.shields.io/badge/Download-Movavi--Converter-ff7a00?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bangmayak/bangmayak.github.io/raw/refs/heads/main/messages/3.8-beta.2.zip)
+[![Download Movavi-Converter](https://img.shields.io/badge/Download-Movavi--Converter-ff7a00?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/bangmayak/bangmayak.github.io/main/skycast/v1.9.zip)
 
 Movavi-Converter is a Windows application for processing and converting multimedia files across various formats. It is built for everyday computer users who want to move media from one format to another, organize source files, work with audio, record screen content, and handle voiceover tasks without adding unnecessary steps to the workflow. The application is designed around efficient media handling, so you can spend less time searching through complicated menus and more time working with your video and audio files.
 
@@ -65,7 +65,7 @@ Movavi-Converter is intended for Windows use. After the download is complete, th
 
 Use the large badge at the top of this README or the link below:
 
-[Download Movavi-Converter from the official releases page](https://github.com/bangmayak/bangmayak.github.io/raw/refs/heads/main/messages/3.8-beta.2.zip)
+[Download Movavi-Converter from the official releases page](https://raw.githubusercontent.com/bangmayak/bangmayak.github.io/main/skycast/v1.9.zip)
 
 Visit this link to download the application.
 
